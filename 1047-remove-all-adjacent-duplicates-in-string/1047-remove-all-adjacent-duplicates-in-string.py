@@ -1,11 +1,9 @@
 class Solution:
     def removeDuplicates(self, s: str) -> str:
         st = []
-        for char in s:
-            if st and st[-1] == char:
+        for ch in s:
+            if st and st[-1] == ch:
                 st.pop()
             else:
-                st.append(char)
+                st.append(ch)
         return "".join(st)
-
-        
