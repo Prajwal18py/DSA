@@ -94,6 +94,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Prajwal18py/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/Prajwal18py/DSA/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Prajwal18py/DSA/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/Prajwal18py/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Prajwal18py/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -154,5 +155,10 @@ To build a strong foundation in computer science fundamentals and write clean, e
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Prajwal18py/DSA/tree/master/0020-valid-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Prajwal18py/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Prajwal18py/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
