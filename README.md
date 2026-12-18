@@ -26,6 +26,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 | [0209-minimum-size-subarray-sum](https://github.com/Prajwal18py/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/Prajwal18py/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/Prajwal18py/DSA/tree/master/0485-max-consecutive-ones) |
+| [0503-next-greater-element-ii](https://github.com/Prajwal18py/DSA/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/Prajwal18py/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Prajwal18py/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/Prajwal18py/DSA/tree/master/0705-design-hashset) |
@@ -160,6 +161,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Prajwal18py/DSA/tree/master/0020-valid-parentheses) |
+| [0503-next-greater-element-ii](https://github.com/Prajwal18py/DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Prajwal18py/DSA/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Prajwal18py/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
@@ -169,5 +171,6 @@ To build a strong foundation in computer science fundamentals and write clean, e
 ## Monotonic Stack
 |  |
 | ------- |
+| [0503-next-greater-element-ii](https://github.com/Prajwal18py/DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Prajwal18py/DSA/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
