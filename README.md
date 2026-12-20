@@ -103,6 +103,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 | [0076-minimum-window-substring](https://github.com/Prajwal18py/DSA/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/Prajwal18py/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Prajwal18py/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Prajwal18py/DSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -164,6 +165,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 | [0503-next-greater-element-ii](https://github.com/Prajwal18py/DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Prajwal18py/DSA/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Prajwal18py/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Prajwal18py/DSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
