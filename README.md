@@ -97,6 +97,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 | [0705-design-hashset](https://github.com/Prajwal18py/DSA/tree/master/0705-design-hashset) |
 | [0904-fruit-into-baskets](https://github.com/Prajwal18py/DSA/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Prajwal18py/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1189-maximum-number-of-balloons](https://github.com/Prajwal18py/DSA/tree/master/1189-maximum-number-of-balloons) |
 ## String
 |  |
 | ------- |
@@ -107,6 +108,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 | [0387-first-unique-character-in-a-string](https://github.com/Prajwal18py/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Prajwal18py/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Prajwal18py/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1189-maximum-number-of-balloons](https://github.com/Prajwal18py/DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Prajwal18py/DSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 ## Linked List
 |  |
@@ -156,6 +158,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 | ------- |
 | [0383-ransom-note](https://github.com/Prajwal18py/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Prajwal18py/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [1189-maximum-number-of-balloons](https://github.com/Prajwal18py/DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1603-design-parking-system](https://github.com/Prajwal18py/DSA/tree/master/1603-design-parking-system) |
 ## Hash Function
 |  |
