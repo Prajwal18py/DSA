@@ -34,6 +34,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 | [0705-design-hashset](https://github.com/Prajwal18py/DSA/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/Prajwal18py/DSA/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Prajwal18py/DSA/tree/master/0739-daily-temperatures) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Prajwal18py/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0904-fruit-into-baskets](https://github.com/Prajwal18py/DSA/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Prajwal18py/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Prajwal18py/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -69,6 +70,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 | [0209-minimum-size-subarray-sum](https://github.com/Prajwal18py/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/Prajwal18py/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/Prajwal18py/DSA/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Prajwal18py/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -189,4 +191,8 @@ To build a strong foundation in computer science fundamentals and write clean, e
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/Prajwal18py/DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Prajwal18py/DSA/tree/master/0739-daily-temperatures) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Prajwal18py/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
