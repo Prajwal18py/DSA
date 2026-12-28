@@ -19,6 +19,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 | ------- |
 | [0015-3sum](https://github.com/Prajwal18py/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Prajwal18py/DSA/tree/master/0016-3sum-closest) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Prajwal18py/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Prajwal18py/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0057-insert-interval](https://github.com/Prajwal18py/DSA/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/Prajwal18py/DSA/tree/master/0075-sort-colors) |
@@ -66,6 +67,7 @@ To build a strong foundation in computer science fundamentals and write clean, e
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Prajwal18py/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Prajwal18py/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Prajwal18py/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prajwal18py/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
